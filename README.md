@@ -22,5 +22,5 @@ docker compose up --build
 
 ## Estrutura do Projeto
 - `app.js`: Arquivo principal responsável por orquestrar a leitura e escrita.
-- `taskService.js`: Arquivo focado exclusivamente nas regras de negócio matemáticas e agrupamentos (Separation of Concerns).
+- `taskService.js`: Arquivo focado exclusivamente nas regras de negócio.
 - `Dockerfile` / `docker-compose.yml`: Configurações de ambiente e execução.
