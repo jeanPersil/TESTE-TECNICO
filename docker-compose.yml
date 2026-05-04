@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  gerador-relatorio:
+    build: .
+    container_name: app-tarefas
+
+    volumes:
+      - .:/app
