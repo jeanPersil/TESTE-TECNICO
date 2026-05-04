@@ -14,8 +14,8 @@ A aplicação foi desenvolvida para ser executada exclusivamente via container, 
 2. Abra o terminal na raiz do projeto.
 3. Execute o seguinte comando:
 
-\`\`\`bash
-compose up --build
+\`\`\`
+docker compose up --build
 \`\`\`
 
 4. Após a execução, o container será encerrado automaticamente e o arquivo `result.json` será gerado na raiz do projeto contendo o relatório final.
